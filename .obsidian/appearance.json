@@ -1,0 +1,10 @@
+{
+  "showRibbon": true,
+  "cssTheme": "AnuPpuccin",
+  "nativeMenus": true,
+  "accentColor": "#c700a2",
+  "interfaceFontFamily": "Fira Code,Cascadia Code",
+  "textFontFamily": "Fira Code",
+  "monospaceFontFamily": "Fira Code",
+  "theme": "obsidian"
+}
